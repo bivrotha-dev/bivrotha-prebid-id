@@ -8,7 +8,11 @@ Not on npm yet. Build from the mirror (`npm run build` produces `dist/`) and inc
 
 ```js
 import { bivrothaIdSubmodule } from "./bivrotha-prebid-id.js";
-pbjs.que.push(() => pbjs.setConfig({ userSync: { userIds: [{ name: "bivrothaId", params: { storageKey: "bv_nid" } }] } }));
+pbjs.que.push(() =>
+  pbjs.setConfig({
+    userSync: { userIds: [{ name: "bivrothaId", params: { storageKey: "bv_nid" } }] },
+  }),
+);
 ```
 
 ## Consent
