@@ -21,7 +21,7 @@ When GDPR applies: TCF purpose 1 is needed to read the stored id and purposes 1 
 
 ## Status
 
-The id is read from `localStorage` (`bv_nid` by default). The Network-ID handoff that writes it is not on the public edge yet ([K16](https://bivrotha.com/docs/known-issues#k16)), so the module has nothing to send today.
+The id is read from `localStorage` (`bv_nid` by default). The Network-ID handoff writes it (`/v1/handoff/*` on the edge, off until the property enables it), so until then the module sends nothing.
 
 ## Documentation
 
