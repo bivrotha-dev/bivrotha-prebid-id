@@ -1,11 +1,33 @@
-# Bivrotha Prebid ID module
+# @bivrotha/prebid-id
 
-Prebid.js user ID submodule for Bivrotha.
+Prebid.js user ID submodule (`bivrothaId`) that passes the Bivrotha Network ID to bidders as an EID (`source: "bivrotha.com"`, `atype: 1`), only with consent.
 
+## Install
+
+Not on npm yet. Build from the mirror (`npm run build` produces `dist/`) and include the module in your Prebid build, or register it at runtime:
+
+```js
+import { bivrothaIdSubmodule } from "./bivrotha-prebid-id.js";
+pbjs.que.push(() => pbjs.setConfig({ userSync: { userIds: [{ name: "bivrothaId", params: { storageKey: "bv_nid" } }] } }));
 ```
-npm install @bivrotha/prebid-id
-```
 
-Docs: https://bivrotha.com/docs
+## Consent
 
-This repository is a read-only mirror of the SDK in the Bivrotha monorepo. Open issues here; changes land upstream and sync automatically.
+When GDPR applies: TCF purpose 1 is needed to read the stored id and purposes 1 and 4 to send it. Missing consent data fails closed. Outside GDPR scope (`gdprApplies: false`) the id is passed.
+
+## Status
+
+The id is read from `localStorage` (`bv_nid` by default). The Network-ID handoff that writes it is not on the public edge yet ([K16](https://bivrotha.com/docs/known-issues#k16)), so the module has nothing to send today.
+
+## Documentation
+
+- [Identity](https://bivrotha.com/docs/concepts/identity)
+- [The network](https://bivrotha.com/docs/concepts/network)
+- [Known issues](https://bivrotha.com/docs/known-issues)
+- Changelog: https://bivrotha.com/docs/changelog
+
+## License
+
+Apache-2.0.
+
+This repository is a read-only mirror of the package in the Bivrotha monorepo. Open issues here; changes land upstream and sync automatically.
