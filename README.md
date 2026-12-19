@@ -34,4 +34,4 @@ The id is read from `localStorage` (`bv_nid` by default). The Network-ID handoff
 
 Apache-2.0.
 
-This repository is a read-only mirror of the package in the Bivrotha monorepo. Open issues here; changes land upstream and sync automatically.
+This repository is a read-only mirror of the package in the Bivrotha monorepo. Open issues [here](https://github.com/bivrotha-dev/bivrotha-prebid-id/issues/new?template=sdk.yml); changes land upstream and sync automatically.
