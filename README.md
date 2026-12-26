@@ -1,5 +1,7 @@
 # @bivrotha/prebid-id
 
+> **Status: maintained, not developed.** It keeps working and gets fixes; no new features are planned.
+
 Prebid.js user ID submodule (`bivrothaId`) that passes the Bivrotha Network ID to bidders as an EID (`source: "bivrotha.com"`, `atype: 1`), only with consent.
 
 ## Install
