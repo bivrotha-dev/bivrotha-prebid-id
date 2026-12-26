@@ -6,7 +6,7 @@ Prebid.js user ID submodule (`bivrothaId`) that passes the Bivrotha Network ID t
 
 ## Install
 
-Not on npm yet. Build from the mirror (`npm run build` produces `dist/`) and include the module in your Prebid build, or register it at runtime:
+`npm i @bivrotha/prebid-id`, then include the module in your Prebid build, or register it at runtime:
 
 ```js
 import { bivrothaIdSubmodule } from "./bivrotha-prebid-id.js";
